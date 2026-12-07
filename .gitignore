@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+generated/
+tsconfig.tsbuildinfo
+next-env.d.ts
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
+AGENTS.md
+*.log
