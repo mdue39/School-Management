@@ -1,3 +1,53 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+  h1,
+  h2 {
+    @apply font-serif;
+  }
+}
+
+/* Reusable pieces, so every page looks the same */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pencil;
+  }
+  .btn-primary {
+    @apply bg-chalk text-white hover:bg-chalk-light;
+  }
+  .btn-secondary {
+    @apply border border-rule bg-white text-ink hover:bg-paper;
+  }
+  .btn-danger {
+    @apply bg-red-700 text-white hover:bg-red-800;
+  }
+
+  .field {
+    @apply block text-sm font-medium;
+  }
+  .input {
+    @apply mt-1 w-full rounded-md border border-rule bg-white px-3 py-2 text-sm focus:border-chalk focus:outline-none focus:ring-2 focus:ring-chalk/20;
+  }
+
+  .panel {
+    @apply rounded-md border border-rule bg-white;
+  }
+
+  .data-table {
+    @apply w-full text-left text-sm;
+  }
+  .data-table th {
+    @apply border-b border-rule bg-paper px-4 py-3 font-semibold text-ink-muted;
+  }
+  .data-table td {
+    @apply border-b border-rule px-4 py-3;
+  }
+  .data-table tr:last-child td {
+    @apply border-b-0;
+  }
+}
